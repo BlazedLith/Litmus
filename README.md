@@ -9,7 +9,7 @@
 
 ## b. Live URL
 
-**Live app:** [https://litmus-ruddy.vercel.app/]((https://litmus-ruddy.vercel.app/))
+**Live app:** [litmus-ruddy.vercel.app](https://litmus-ruddy.vercel.app/)
 
 ## c. Features
 
